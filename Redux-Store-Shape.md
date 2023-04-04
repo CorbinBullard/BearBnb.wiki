@@ -1,5 +1,5 @@
 Welcome to the API-project wiki!
-```
+```js
 store = {
   session: {},
   spots: {
