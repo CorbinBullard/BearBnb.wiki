@@ -1,5 +1,5 @@
 Welcome to the API-project wiki!
-`
+```
 store = {
   session: {},
   spots: {
@@ -71,4 +71,4 @@ store = {
     },
   },
 };
-`
+```
